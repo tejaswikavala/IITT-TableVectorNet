@@ -184,19 +184,13 @@ The completed work contributed to the experimental workflow and documentation of
 
 ### Figure 1 — TableVectorNet Benchmarking Workflow
 
-The overall workflow followed for dataset preparation, preprocessing and benchmarking.
-
 ![TableVectorNet Workflow](figures/fig1.png)
 
 ### Figure 2 — Five-Channel Tensor Design
 
-Illustration of the five-channel representation used for table-cell localization.
-
 ![Five Channel Tensor Design](figures/fig2.png)
 
 ### Figure 3 — Benchmark Evaluation Results
-
-Comparative experimental results from the table segmentation benchmarking study.
 
 ![Benchmark Evaluation Results](figures/fig3%20Benchmark%20Evaluation%20Results.png)
 ---
