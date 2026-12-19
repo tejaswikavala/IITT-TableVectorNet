@@ -180,19 +180,6 @@ As Intern 1, my contributions focused on dataset verification, preprocessing, da
 
 The completed work contributed to the experimental workflow and documentation of the TableSeg WACV research project.
 
-## 11. Research Figures and Visualizations
-
-### Figure 1 — Benchmarking Workflow
-
-![Figure 1](./figures/fig1.png)
-
-### Figure 2 — Five-Channel Tensor Design
-
-![Figure 2](./figures/fig2.png)
-
-### Figure 3 — Benchmark Evaluation Results
-
-![Figure 3](./figures/fig3%20Benchmark%20Evaluation%20Results.png)
 ---
 
 **Internship Organization:** Indian Institute of Technology Tirupati  
