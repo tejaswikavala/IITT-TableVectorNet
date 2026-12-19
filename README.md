@@ -180,6 +180,18 @@ As Intern 1, my contributions focused on dataset verification, preprocessing, da
 
 The completed work contributed to the experimental workflow and documentation of the TableSeg WACV research project.
 
+## My Contributions
+
+During my research internship at the Vision Technology Lab, IIT Tirupati, I contributed to the TableVectorNet table segmentation research project.
+
+My work included:
+
+- Analysing benchmark datasets, including WTW and ICDAR2013.
+- Computing dataset statistics and examining annotation structures.
+- Validating dataset integrity and preprocessing workflows.
+- Studying the TableVectorNet architecture and five-channel tensor representation.
+- Supporting benchmark evaluation and experimental analysis.
+- Preparing research figures and project documentation.
 ---
 
 **Internship Organization:** Indian Institute of Technology Tirupati  
